@@ -1,0 +1,14 @@
+{
+  "name": "prateek-game-studios",
+  "owner": {
+    "name": "prateekroonwal-capsitech"
+  },
+  "plugins": [
+    {
+      "name": "claude-code-game-studios",
+      "source": "./",
+      "description": "49 game-dev agents (creative director to QA) and 78 skills that run a whole game dev cycle in Claude Code. Fork of Donchitos/Claude-Code-Game-Studios.",
+      "version": "1.3.0"
+    }
+  ]
+}

@@ -17,6 +17,18 @@
 
 ---
 
+## Install as a Claude Code plugin
+
+```
+/plugin marketplace add prateekroonwal-capsitech/Claude-Code-Game-Studios
+/plugin install claude-code-game-studios@prateek-game-studios
+```
+
+The plugin loads the 49 agents and 78 skills. Hooks, the status line and the
+`.claude/docs`, `.claude/scripts` and template files are not part of the plugin:
+skills that read those paths need this repo's `.claude/` folder in your project
+(copy it in, or use the repo as your project template) to work fully.
+
 ## Make me a game
 
 Open Claude Code in a copy of this repository and say what you want:
